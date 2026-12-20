@@ -1,0 +1,41 @@
+{
+  "source_sha256": "956956c09c1764584fa08acd0f6876475626bcedcd6a6b1f8c492c2e9a2089ea",
+  "raw_rows": 123117,
+  "raw_features": 83,
+  "raw_missing_cells": 0,
+  "original_duplicates_excluding_index": 5195,
+  "model_rows": 17533,
+  "removed_repeated_model_records": 105584,
+  "features": 41,
+  "numerical_features": 39,
+  "categorical_features": 2,
+  "unique_input_groups": 3794,
+  "ambiguous_class_input_groups": 18,
+  "train_n": 14023,
+  "test_n": 3510,
+  "train_groups": 3022,
+  "test_groups": 772,
+  "train_normal": 9419,
+  "train_attack": 4604,
+  "test_normal": 2357,
+  "test_attack": 1153,
+  "raw_class_counts": {
+    "0": 12507,
+    "1": 110610
+  },
+  "model_class_counts": {
+    "0": 11776,
+    "1": 5757
+  },
+  "train_duration_quantiles": {
+    "0.0": 0.0,
+    "0.25": 0.0374375,
+    "0.5": 0.8630389999999999,
+    "0.75": 29.050556,
+    "0.95": 62.0846312,
+    "0.99": 171.24200436,
+    "1.0": 21728.335578
+  },
+  "zero_durations_model": 88,
+  "train_test_group_overlap": 0
+}

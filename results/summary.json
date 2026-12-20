@@ -1,0 +1,15 @@
+{
+  "classification_selected_by_cv": "RandomForest",
+  "classification_test_macro_f1": 0.9331365522444361,
+  "classification_test_attack_recall": 0.8664353859496965,
+  "regression_selected_by_cv": "RandomForestRegressor",
+  "regression_test_MAE_seconds": 16.15629740830737,
+  "regression_test_R2": -0.23759339953211533,
+  "clustering_k": 7,
+  "ann_epochs": 172,
+  "ann_hit_max_iter": false,
+  "fit_warning_count": 4,
+  "transformed_feature_count": 51,
+  "test_used_for_model_or_k_selection": false,
+  "scope": "UCI RT-IoT2022 benzersiz modelleme kayıtları; aynı X grupları eğitim/test/CV arasında ayrık."
+}

@@ -1,0 +1,4 @@
+Model,CV macro F1,Egitim macro F1,Test macro F1
+Çoğunluk,"0,402","0,402","0,402"
+ANN,"0,802","0,984","0,936"
+Random Forest,"0,824","0,996","0,933"

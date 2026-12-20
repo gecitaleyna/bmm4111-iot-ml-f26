@@ -1,0 +1,46 @@
+column,reason
+Unnamed: 0,CSV sıra/kimlik sütunu
+id.orig_p,Port: deney ortamına özgü ipucu riski
+id.resp_p,Port: deney ortamına özgü ipucu riski
+flow_duration,Regresyon hedefi
+fwd_pkts_per_sec,Süre kullanılarak hesaplanmış hız
+bwd_pkts_per_sec,Süre kullanılarak hesaplanmış hız
+flow_pkts_per_sec,Süre kullanılarak hesaplanmış hız
+fwd_iat.min,Zaman bilgisi: süre hedefini açığa çıkarabilir
+fwd_iat.max,Zaman bilgisi: süre hedefini açığa çıkarabilir
+fwd_iat.tot,Zaman bilgisi: süre hedefini açığa çıkarabilir
+fwd_iat.avg,Zaman bilgisi: süre hedefini açığa çıkarabilir
+fwd_iat.std,Zaman bilgisi: süre hedefini açığa çıkarabilir
+bwd_iat.min,Zaman bilgisi: süre hedefini açığa çıkarabilir
+bwd_iat.max,Zaman bilgisi: süre hedefini açığa çıkarabilir
+bwd_iat.tot,Zaman bilgisi: süre hedefini açığa çıkarabilir
+bwd_iat.avg,Zaman bilgisi: süre hedefini açığa çıkarabilir
+bwd_iat.std,Zaman bilgisi: süre hedefini açığa çıkarabilir
+flow_iat.min,Zaman bilgisi: süre hedefini açığa çıkarabilir
+flow_iat.max,Zaman bilgisi: süre hedefini açığa çıkarabilir
+flow_iat.tot,Zaman bilgisi: süre hedefini açığa çıkarabilir
+flow_iat.avg,Zaman bilgisi: süre hedefini açığa çıkarabilir
+flow_iat.std,Zaman bilgisi: süre hedefini açığa çıkarabilir
+payload_bytes_per_second,Süre kullanılarak hesaplanmış hız
+fwd_subflow_pkts,Zaman eşiklerine dayalı alt akış/iletim özeti
+bwd_subflow_pkts,Zaman eşiklerine dayalı alt akış/iletim özeti
+fwd_subflow_bytes,Zaman eşiklerine dayalı alt akış/iletim özeti
+bwd_subflow_bytes,Zaman eşiklerine dayalı alt akış/iletim özeti
+fwd_bulk_bytes,Zaman eşiklerine dayalı alt akış/iletim özeti
+bwd_bulk_bytes,Zaman eşiklerine dayalı alt akış/iletim özeti
+fwd_bulk_packets,Zaman eşiklerine dayalı alt akış/iletim özeti
+bwd_bulk_packets,Zaman eşiklerine dayalı alt akış/iletim özeti
+fwd_bulk_rate,Süre kullanılarak hesaplanmış hız
+bwd_bulk_rate,Süre kullanılarak hesaplanmış hız
+active.min,Zaman bilgisi: süre hedefini açığa çıkarabilir
+active.max,Zaman bilgisi: süre hedefini açığa çıkarabilir
+active.tot,Zaman bilgisi: süre hedefini açığa çıkarabilir
+active.avg,Zaman bilgisi: süre hedefini açığa çıkarabilir
+active.std,Zaman bilgisi: süre hedefini açığa çıkarabilir
+idle.min,Zaman bilgisi: süre hedefini açığa çıkarabilir
+idle.max,Zaman bilgisi: süre hedefini açığa çıkarabilir
+idle.tot,Zaman bilgisi: süre hedefini açığa çıkarabilir
+idle.avg,Zaman bilgisi: süre hedefini açığa çıkarabilir
+idle.std,Zaman bilgisi: süre hedefini açığa çıkarabilir
+Attack_type,Sınıflandırma hedefi veya kaynağı
+y_class,Sınıflandırma hedefi veya kaynağı

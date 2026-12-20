@@ -1,0 +1,22 @@
+[
+  {
+    "stage": "ANN",
+    "category": "ConvergenceWarning",
+    "message": "Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet."
+  },
+  {
+    "stage": "ANN",
+    "category": "ConvergenceWarning",
+    "message": "Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet."
+  },
+  {
+    "stage": "ANN",
+    "category": "ConvergenceWarning",
+    "message": "Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet."
+  },
+  {
+    "stage": "ANN",
+    "category": "ConvergenceWarning",
+    "message": "Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet."
+  }
+]

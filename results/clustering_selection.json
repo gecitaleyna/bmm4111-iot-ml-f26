@@ -1,0 +1,7 @@
+{
+  "selected_k": 7,
+  "criterion": "maximum sampled silhouette for k=2..8",
+  "silhouette_sample_size": 2000,
+  "fitted_on": "X_train only",
+  "targets_used": false
+}

@@ -1,0 +1,19 @@
+{
+  "primary_metric": "f1_macro",
+  "selected_family_by_training_cv": "RandomForest",
+  "best_parameters": {
+    "ANN": {
+      "model__alpha": 0.01,
+      "model__hidden_layer_sizes": [
+        64,
+        32
+      ]
+    },
+    "RandomForest": {
+      "model__max_depth": null,
+      "model__min_samples_leaf": 2
+    }
+  },
+  "decision_threshold": 0.5,
+  "test_used_for_selection": false
+}

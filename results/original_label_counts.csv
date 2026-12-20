@@ -1,0 +1,13 @@
+original_label,count
+DOS_SYN_Hping,94659
+Thing_Speak,8108
+ARP_poisioning,7750
+MQTT_Publish,4146
+NMAP_UDP_SCAN,2590
+NMAP_XMAS_TREE_SCAN,2010
+NMAP_OS_DETECTION,2000
+NMAP_TCP_scan,1002
+DDOS_Slowloris,534
+Wipro_bulb,253
+Metasploit_Brute_Force_SSH,37
+NMAP_FIN_SCAN,28

@@ -1,0 +1,16 @@
+{
+  "primary_metric": "MAE_seconds",
+  "selected_family_by_training_cv": "RandomForestRegressor",
+  "best_parameters": {
+    "Ridge_log_target": {
+      "model__regressor__alpha": 100.0
+    },
+    "RandomForestRegressor": {
+      "model": "RandomForestRegressor(n_estimators=120, n_jobs=2, random_state=42)",
+      "model__max_depth": null,
+      "model__min_samples_leaf": 2
+    }
+  },
+  "test_used_for_selection": false,
+  "MAPE": "Hedef sıfır/sıfıra yakın süreler içerdiği için kullanılmadı."
+}

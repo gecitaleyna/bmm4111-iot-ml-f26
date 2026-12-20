@@ -1,0 +1,83 @@
+{
+  "Baseline_majority": {
+    "Normal": {
+      "precision": 0.6715099715099715,
+      "recall": 1.0,
+      "f1-score": 0.8034770751661837,
+      "support": 2357.0
+    },
+    "Saldırı": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1153.0
+    },
+    "accuracy": 0.6715099715099715,
+    "macro avg": {
+      "precision": 0.33575498575498575,
+      "recall": 0.5,
+      "f1-score": 0.40173853758309186,
+      "support": 3510.0
+    },
+    "weighted avg": {
+      "precision": 0.45092564183732275,
+      "recall": 0.6715099715099715,
+      "f1-score": 0.5395428678537593,
+      "support": 3510.0
+    }
+  },
+  "ANN": {
+    "Normal": {
+      "precision": 0.9380817482800485,
+      "recall": 0.9834535426389478,
+      "f1-score": 0.9602319801159901,
+      "support": 2357.0
+    },
+    "Saldırı": {
+      "precision": 0.9624639076034649,
+      "recall": 0.8673026886383348,
+      "f1-score": 0.9124087591240876,
+      "support": 1153.0
+    },
+    "accuracy": 0.9452991452991453,
+    "macro avg": {
+      "precision": 0.9502728279417567,
+      "recall": 0.9253781156386414,
+      "f1-score": 0.9363203696200388,
+      "support": 3510.0
+    },
+    "weighted avg": {
+      "precision": 0.9460910444908461,
+      "recall": 0.9452991452991453,
+      "f1-score": 0.9445225288898751,
+      "support": 3510.0
+    }
+  },
+  "RandomForest": {
+    "Normal": {
+      "precision": 0.9374746244417377,
+      "recall": 0.9796351294017819,
+      "f1-score": 0.958091286307054,
+      "support": 2357.0
+    },
+    "Saldırı": {
+      "precision": 0.9541547277936963,
+      "recall": 0.8664353859496965,
+      "f1-score": 0.9081818181818182,
+      "support": 1153.0
+    },
+    "accuracy": 0.9424501424501425,
+    "macro avg": {
+      "precision": 0.945814676117717,
+      "recall": 0.9230352576757392,
+      "f1-score": 0.9331365522444361,
+      "support": 3510.0
+    },
+    "weighted avg": {
+      "precision": 0.9429538720670392,
+      "recall": 0.9424501424501425,
+      "f1-score": 0.9416965237006731,
+      "support": 3510.0
+    }
+  }
+}

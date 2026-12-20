@@ -1,0 +1,20 @@
+{
+  "result": "PASS",
+  "checks": [
+    "source SHA-256",
+    "source-linked input group hashes",
+    "source-linked ground truth",
+    "training-only baselines",
+    "target-free X",
+    "disjoint input groups",
+    "CV split overlap",
+    "row alignment",
+    "recomputed test metrics",
+    "confusion counts",
+    "CV-only model selection",
+    "target-free clustering",
+    "executed notebook outputs",
+    "notebook / Python source equivalence"
+  ],
+  "note": "Bu denetimler metrik/bölme tutarlılığını sınar; modelin başka ağlara genellemesini kanıtlamaz."
+}
